@@ -415,21 +415,22 @@
 
     .contact-info {
       display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 4px 8px;
-      font-size: clamp(13.5px, 3.2vw, 17px);
-      line-height: 1.4;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 2px;
+      line-height: 1.35;
       color: var(--navy);
     }
 
     .contact-role {
       font-weight: 700;
+      font-size: clamp(14px, 3.2vw, 16.5px);
       color: var(--emerald);
     }
 
     .contact-number {
       font-weight: 700;
+      font-size: clamp(14.5px, 3.4vw, 17.5px);
       color: var(--navy);
       white-space: nowrap;
     }
@@ -573,7 +574,7 @@
           <div class="contact-list">
             <div class="contact-item-row">
               <div class="contact-info">
-                <span class="contact-role">সভাপতি:</span>
+                <span class="contact-role">সভাপতি</span>
                 <span class="contact-number">০১৮২০-৯৪৫২২৩</span>
               </div>
               <a class="call-btn" href="tel:01820945223" aria-label="সভাপতিকে কল করুন">
@@ -585,7 +586,7 @@
             </div>
             <div class="contact-item-row">
               <div class="contact-info">
-                <span class="contact-role">সাধারণ সম্পাদক:</span>
+                <span class="contact-role">সাধারণ সম্পাদক</span>
                 <span class="contact-number">০১৮১৩-২৮২৮৮৯</span>
               </div>
               <a class="call-btn" href="tel:01813282889" aria-label="সাধারণ সম্পাদককে কল করুন">
