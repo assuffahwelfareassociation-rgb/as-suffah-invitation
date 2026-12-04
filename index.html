@@ -363,6 +363,61 @@
       color: var(--navy);
     }
 
+    /* Bottom Contact Bar (Always 1 Row, Same Bangla Serif Font) */
+    .contact-bar {
+      margin-top: 20px;
+      padding: 11px clamp(8px, 2vw, 18px);
+      background: var(--gold-soft);
+      border: 1px solid rgba(198, 149, 59, 0.35);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: nowrap;
+      gap: clamp(4px, 1.5vw, 14px);
+      font-family: var(--font-serif);
+      font-size: clamp(9.5px, 2.5vw, 15.5px);
+      line-height: 1.4;
+      text-align: center;
+      white-space: nowrap;
+    }
+
+    .contact-title {
+      font-weight: 700;
+      color: var(--emerald);
+    }
+
+    .contact-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      color: var(--navy);
+      white-space: nowrap;
+    }
+
+    .contact-role {
+      font-weight: 600;
+      color: var(--text-body);
+    }
+
+    .contact-link {
+      font-weight: 700;
+      color: var(--navy);
+      text-decoration: none;
+      border-bottom: 1px dashed rgba(19, 74, 60, 0.4);
+      transition: color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .contact-link:hover {
+      color: var(--emerald);
+      border-bottom-color: var(--emerald);
+    }
+
+    .contact-sep {
+      color: var(--gold);
+      font-weight: 700;
+    }
+
     @media (max-width: 640px) {
       .hero-banner {
         padding: 30px 20px 70px;
@@ -472,6 +527,19 @@
           <div class="sig-role">পরিচালনা পরিষদ</div>
           <div class="sig-org">আস-সুফ্ফাহ কল্যাণ সমিতি</div>
         </footer>
+
+        <div class="contact-bar" aria-label="যোগাযোগ">
+          <span class="contact-title">যোগাযোগ:</span>
+          <span class="contact-item">
+            <span class="contact-role">সভাপতি:</span>
+            <a class="contact-link" href="tel:01820945223">০১৮২০-৯৪৫২২৩</a>
+          </span>
+          <span class="contact-sep" aria-hidden="true">|</span>
+          <span class="contact-item">
+            <span class="contact-role">সাধারণ সম্পাদক:</span>
+            <a class="contact-link" href="tel:01813282889">০১৮১৩-২৮২৮৮৯</a>
+          </span>
+        </div>
       </div>
     </section>
   </main>
