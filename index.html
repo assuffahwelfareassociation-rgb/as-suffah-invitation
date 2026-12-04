@@ -363,69 +363,105 @@
       color: var(--navy);
     }
 
-    /* Bottom Contact Bar (Row 1: Title, Row 2: Both Numbers in 1 Row) */
-    .contact-bar {
-      margin-top: 20px;
-      padding: 12px clamp(10px, 2.5vw, 20px);
+    /* Contact Box (Below Countdown) */
+    .contact-box {
+      margin-top: 22px;
+      padding: 18px clamp(12px, 3vw, 22px);
       background: var(--gold-soft);
-      border: 1px solid rgba(198, 149, 59, 0.35);
-      border-radius: 12px;
+      border: 1px solid rgba(198, 149, 59, 0.4);
+      border-radius: 16px;
+      font-family: var(--font-serif);
       display: flex;
       flex-direction: column;
       align-items: center;
-      justify-content: center;
-      gap: 6px;
-      font-family: var(--font-serif);
-      text-align: center;
+      gap: 14px;
     }
 
-    .contact-title {
-      font-weight: 700;
-      font-size: 16px;
-      line-height: 1.3;
-      color: var(--emerald);
-    }
-
-    .contact-row {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-wrap: nowrap;
-      gap: clamp(6px, 2vw, 16px);
-      font-size: clamp(11px, 3vw, 15.5px);
-      line-height: 1.4;
-      white-space: nowrap;
-    }
-
-    .contact-item {
+    .contact-shape {
       display: inline-flex;
       align-items: center;
-      gap: 4px;
+      justify-content: center;
+      font-family: var(--font-serif);
+      font-size: 16px;
+      font-weight: 700;
+      color: #ffffff;
+      background: linear-gradient(135deg, var(--navy) 0%, var(--emerald) 100%);
+      border: 1.5px solid var(--gold);
+      padding: 5px 26px;
+      border-radius: 999px;
+      box-shadow: 0 4px 12px rgba(18, 33, 56, 0.12);
+      letter-spacing: 0.3px;
+    }
+
+    .contact-list {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .contact-item-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: #ffffff;
+      border: 1px solid var(--border-soft);
+      border-left: 4px solid var(--gold);
+      border-radius: 12px;
+      padding: 10px clamp(10px, 2.5vw, 16px);
+      box-shadow: 0 2px 8px rgba(18, 33, 56, 0.04);
+    }
+
+    .contact-info {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 4px 8px;
+      font-size: clamp(13.5px, 3.2vw, 17px);
+      line-height: 1.4;
       color: var(--navy);
-      white-space: nowrap;
     }
 
     .contact-role {
-      font-weight: 600;
-      color: var(--text-body);
+      font-weight: 700;
+      color: var(--emerald);
     }
 
-    .contact-link {
+    .contact-number {
       font-weight: 700;
       color: var(--navy);
-      text-decoration: none;
-      border-bottom: 1px dashed rgba(19, 74, 60, 0.4);
-      transition: color 0.2s ease, border-color 0.2s ease;
+      white-space: nowrap;
     }
 
-    .contact-link:hover {
-      color: var(--emerald);
-      border-bottom-color: var(--emerald);
-    }
-
-    .contact-sep {
-      color: var(--gold);
+    .call-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--font-serif);
+      font-size: clamp(12.5px, 2.8vw, 14.5px);
       font-weight: 700;
+      color: #ffffff;
+      background: linear-gradient(135deg, var(--emerald) 0%, var(--emerald-mid) 100%);
+      border: 1px solid rgba(198, 149, 59, 0.45);
+      padding: 6px clamp(10px, 2.5vw, 15px);
+      border-radius: 999px;
+      text-decoration: none;
+      white-space: nowrap;
+      flex-shrink: 0;
+      box-shadow: 0 3px 10px rgba(19, 74, 60, 0.18);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .call-btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 5px 14px rgba(19, 74, 60, 0.25);
+    }
+
+    .call-btn svg {
+      width: 14px;
+      height: 14px;
+      flex-shrink: 0;
     }
 
     @media (max-width: 640px) {
@@ -532,26 +568,41 @@
           </div>
         </div>
 
+        <div class="contact-box" aria-label="যোগাযোগ">
+          <div class="contact-shape">যোগাযোগ</div>
+          <div class="contact-list">
+            <div class="contact-item-row">
+              <div class="contact-info">
+                <span class="contact-role">সভাপতি:</span>
+                <span class="contact-number">০১৮২০-৯৪৫২২৩</span>
+              </div>
+              <a class="call-btn" href="tel:01820945223" aria-label="সভাপতিকে কল করুন">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                <span>কল করুন</span>
+              </a>
+            </div>
+            <div class="contact-item-row">
+              <div class="contact-info">
+                <span class="contact-role">সাধারণ সম্পাদক:</span>
+                <span class="contact-number">০১৮১৩-২৮২৮৮৯</span>
+              </div>
+              <a class="call-btn" href="tel:01813282889" aria-label="সাধারণ সম্পাদককে কল করুন">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                <span>কল করুন</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
         <footer class="signature-section">
           <div class="sig-thanks">ধন্যবাদান্তে,</div>
           <div class="sig-role">পরিচালনা পরিষদ</div>
           <div class="sig-org">আস-সুফ্ফাহ কল্যাণ সমিতি</div>
         </footer>
-
-        <div class="contact-bar" aria-label="যোগাযোগ">
-          <div class="contact-title">যোগাযোগ</div>
-          <div class="contact-row">
-            <span class="contact-item">
-              <span class="contact-role">সভাপতি:</span>
-              <a class="contact-link" href="tel:01820945223">০১৮২০-৯৪৫২২৩</a>
-            </span>
-            <span class="contact-sep" aria-hidden="true">|</span>
-            <span class="contact-item">
-              <span class="contact-role">সাধারণ সম্পাদক:</span>
-              <a class="contact-link" href="tel:01813282889">০১৮১৩-২৮২৮৮৯</a>
-            </span>
-          </div>
-        </div>
       </div>
     </section>
   </main>
